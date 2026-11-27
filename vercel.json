@@ -24,7 +24,7 @@
       ]
     },
     {
-      "source": "/(css|js|assets)/(.*)",
+      "source": "/(css|js|assets|gestao)/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
@@ -40,6 +40,18 @@
           "value": "public, max-age=31536000, immutable"
         }
       ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "gestao.desenvor.com.br"
+        }
+      ],
+      "destination": "/gestao"
     }
   ]
 }

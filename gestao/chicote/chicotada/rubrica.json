@@ -1,0 +1,13 @@
+{
+  "itens": [
+    { "id": "nivel", "pontos": 6, "evidencia": "1440-dobra.png: h1 Manrope 800 61px −0,04em em duas cores; hero 'produto emergindo' com pódio (celular + relatório + saldo) ligado por fios; painéis arredondados recuados 12px; cards do bento mostram telas (ranking, kanban, esteira, robô); pílula, grade de pontos, linhas finas. Sem fotos (software), então 'mesmo ensaio' vale pelas telas no mesmo sistema de cor do produto." },
+    { "id": "hero-frase", "pontos": 4, "evidencia": "h1 'O relatório sai sozinho. O saldo avisa antes de acabar.' 10 palavras, 3 linhas a 360px (360-dobra.png); específica de agência de tráfego (saldo da conta de anúncio); concreta; fala do resultado do dono; sem jargão." },
+    { "id": "roteiro", "pontos": 3, "evidencia": "7 capítulos com função única (fisgar, dor, virada, explicar, objeção, prova, chamar) — ficha.md; CTA no hero, no fim da semana, no cabeçalho, barra fixa no celular depois do hero e no formulário." },
+    { "id": "metafora", "pontos": 4, "evidencia": "Metáfora 'o sistema fala com você no WhatsApp' (ficha.md): .msg e .marco são balões com hora; trilho da semana; bento com hierarquia (Tráfego 2×2) e órbita; nenhum passo 1-2-3 em fila de ícones." },
+    { "id": "composicao", "pontos": 3, "evidencia": "composicao.md com eixo, colunas e peso por capítulo; um peso 1 por dobra (h1); medidas do tokens.css (escala 16×1,25^n, espaço base 8)." },
+    { "id": "costuras", "pontos": 3, "evidencia": "composicao.md: celular atravessa a borda do hero, pergunta-ponte + traço que vira trilho, ritmo claro/escuro com luz; cabeçalho que some/volta justificado; rodapé como 'estado do sistema'. Nenhuma linha de 1px." },
+    { "id": "copy", "pontos": 2, "evidencia": "Jargão: nenhum (portão enxuto). Botões: 'Entrar na lista de espera', 'Quero isso na minha agência'. Números só do PDF (27 telas, 5 integrações, 24 h); nenhum depoimento ou cliente inventado; telas marcadas como ilustrativas." },
+    { "id": "publico", "pontos": 2, "evidencia": "b2b: corpo 16px, mínimo 13px (0 abaixo), contraste 4,5:1 (portão 7/7), alvos 44px (36/36), formulário com rótulo visível, teclado tel, autocomplete, erro escrito ao lado." },
+    { "id": "imagem", "pontos": 3, "evidencia": "Peças: celular 3D CSS, SVG dos fios, SVG da órbita, telas do bento; todas provam o produto funcionando; aria-hidden nas decorativas; prompts.md explica por que não há foto; animação só transform/opacity, uma vez, desligada com reduced-motion." }
+  ]
+}

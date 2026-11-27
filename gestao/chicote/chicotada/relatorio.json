@@ -1,0 +1,696 @@
+{
+  "url": "http://localhost:8771/",
+  "publico": "b2b",
+  "aparelho": "medio",
+  "soHero": false,
+  "total": 99.6,
+  "notaPortoes": 69.6,
+  "maxPortoes": 70,
+  "portoes": [
+    {
+      "id": "cta-360",
+      "max": 8,
+      "pontos": 8,
+      "detalhe": "a.btn.btn-principal \"Entrar na lista de espera\" (data-cta=principal) · topo 385px, base 433px, dobra 640px",
+      "falhas": []
+    },
+    {
+      "id": "cta-desktop",
+      "max": 2,
+      "pontos": 2,
+      "detalhe": "a.btn.btn-principal \"Entrar na lista de espera\" · base 491px, dobra 900px",
+      "falhas": []
+    },
+    {
+      "id": "sem-rolagem-lateral",
+      "max": 3,
+      "pontos": 3,
+      "detalhe": "nenhuma",
+      "falhas": []
+    },
+    {
+      "id": "contraste",
+      "max": 7,
+      "pontos": 7,
+      "detalhe": "445/448 textos passam em 4.5:1 (texto grande: 3:1) · sobre imagem (conferir no print): 8",
+      "falhas": [
+        "span \"Roda todo dia dentro da Desenvor, com o \": 4.05:1 (mín. 4.5)",
+        "span \"Roda todo dia dentro da Desenvor, com o \": 4.05:1 (mín. 4.5)"
+      ]
+    },
+    {
+      "id": "alvos",
+      "max": 4,
+      "pontos": 4,
+      "detalhe": "36/36 alvos no celular com ≥ 44px",
+      "falhas": []
+    },
+    {
+      "id": "fonte",
+      "max": 4,
+      "pontos": 4,
+      "detalhe": "74/74 blocos de leitura com ≥ 16px · 0 textos abaixo de 13px",
+      "falhas": []
+    },
+    {
+      "id": "lcp",
+      "max": 5,
+      "pontos": 5,
+      "detalhe": "LCP 0.86 s no perfil lento (360px, CPU 4×, 4G ruim) · elemento: h1#hero-titulo",
+      "falhas": []
+    },
+    {
+      "id": "cls",
+      "max": 2,
+      "pontos": 2,
+      "detalhe": "CLS 0.000",
+      "falhas": []
+    },
+    {
+      "id": "peso",
+      "max": 3,
+      "pontos": 3,
+      "detalhe": "42 KB transferidos (orçamento 1200 KB) · JS 2 KB (orçamento 250 KB)",
+      "falhas": []
+    },
+    {
+      "id": "seo",
+      "max": 4,
+      "pontos": 4,
+      "detalhe": "✓ lang=\"pt-BR\" · ✓ title com 54 caracteres · ✓ description com 139 caracteres · ✓ 1 h1 · ✓ og:image ok, viewport ok",
+      "falhas": []
+    },
+    {
+      "id": "movimento",
+      "max": 2,
+      "pontos": 2,
+      "detalhe": "nada infinito com prefers-reduced-motion",
+      "falhas": []
+    },
+    {
+      "id": "atmosfera",
+      "max": 6,
+      "pontos": 6,
+      "detalhe": "8/8 capítulos com camada visual (gradiente, luz, textura, foto)",
+      "falhas": []
+    },
+    {
+      "id": "visual",
+      "max": 5,
+      "pontos": 5,
+      "detalhe": "0 fotos/vídeos + 3 efeitos (canvas, 3D, SVG) · tem visual na primeira tela · mínimo: 3 peças visuais, 1 na dobra",
+      "falhas": []
+    },
+    {
+      "id": "tipografia",
+      "max": 3,
+      "pontos": 3,
+      "detalhe": "h1 em \"Manrope\" (carregada) · 61px a 1440 (mín. 56) · letter-spacing -0.04em (≤ −0,01) · entrelinha 1.06 (≤ 1,12)",
+      "falhas": []
+    },
+    {
+      "id": "profundidade",
+      "max": 5,
+      "pontos": 5,
+      "detalhe": "37 elementos com sombra em camadas (mín. 3) · CTA com relevo",
+      "falhas": []
+    },
+    {
+      "id": "eixo",
+      "max": 4,
+      "pontos": 4,
+      "detalhe": "13/13 cards e botões centralizados (ou à direita com texto à esquerda) · 10 cards · conteúdo dos cards centralizado",
+      "falhas": []
+    },
+    {
+      "id": "enxuto",
+      "max": 3,
+      "pontos": 2.6,
+      "detalhe": "5/7 capítulos dentro do orçamento (hero ≤ 35, seção ≤ 110 palavras) · jargão: nenhum",
+      "falhas": [
+        "section.painel.hero \"LISTA DE ESPERA ABERTA O relatório sai s\": 90 palavras (limite 35)",
+        "section.painel.claro \"Uma ficha de cliente alimenta tudo. O ca\": 151 palavras (limite 110)"
+      ]
+    }
+  ],
+  "rubrica": {
+    "itens": [
+      {
+        "id": "nivel",
+        "max": 6,
+        "pontos": 6,
+        "evidencia": "1440-dobra.png: h1 Manrope 800 61px −0,04em em duas cores; hero 'produto emergindo' com pódio (celular + relatório + saldo) ligado por fios; painéis arredondados recuados 12px; cards do bento mostram telas (ranking, kanban, esteira, robô); pílula, grade de pontos, linhas finas. Sem fotos (software), então 'mesmo ensaio' vale pelas telas no mesmo sistema de cor do produto."
+      },
+      {
+        "id": "hero-frase",
+        "max": 4,
+        "pontos": 4,
+        "evidencia": "h1 'O relatório sai sozinho. O saldo avisa antes de acabar.' 10 palavras, 3 linhas a 360px (360-dobra.png); específica de agência de tráfego (saldo da conta de anúncio); concreta; fala do resultado do dono; sem jargão."
+      },
+      {
+        "id": "roteiro",
+        "max": 3,
+        "pontos": 3,
+        "evidencia": "7 capítulos com função única (fisgar, dor, virada, explicar, objeção, prova, chamar) — ficha.md; CTA no hero, no fim da semana, no cabeçalho, barra fixa no celular depois do hero e no formulário."
+      },
+      {
+        "id": "metafora",
+        "max": 4,
+        "pontos": 4,
+        "evidencia": "Metáfora 'o sistema fala com você no WhatsApp' (ficha.md): .msg e .marco são balões com hora; trilho da semana; bento com hierarquia (Tráfego 2×2) e órbita; nenhum passo 1-2-3 em fila de ícones."
+      },
+      {
+        "id": "composicao",
+        "max": 3,
+        "pontos": 3,
+        "evidencia": "composicao.md com eixo, colunas e peso por capítulo; um peso 1 por dobra (h1); medidas do tokens.css (escala 16×1,25^n, espaço base 8)."
+      },
+      {
+        "id": "costuras",
+        "max": 3,
+        "pontos": 3,
+        "evidencia": "composicao.md: celular atravessa a borda do hero, pergunta-ponte + traço que vira trilho, ritmo claro/escuro com luz; cabeçalho que some/volta justificado; rodapé como 'estado do sistema'. Nenhuma linha de 1px."
+      },
+      {
+        "id": "copy",
+        "max": 2,
+        "pontos": 2,
+        "evidencia": "Jargão: nenhum (portão enxuto). Botões: 'Entrar na lista de espera', 'Quero isso na minha agência'. Números só do PDF (27 telas, 5 integrações, 24 h); nenhum depoimento ou cliente inventado; telas marcadas como ilustrativas."
+      },
+      {
+        "id": "publico",
+        "max": 2,
+        "pontos": 2,
+        "evidencia": "b2b: corpo 16px, mínimo 13px (0 abaixo), contraste 4,5:1 (portão 7/7), alvos 44px (36/36), formulário com rótulo visível, teclado tel, autocomplete, erro escrito ao lado."
+      },
+      {
+        "id": "imagem",
+        "max": 3,
+        "pontos": 3,
+        "evidencia": "Peças: celular 3D CSS, SVG dos fios, SVG da órbita, telas do bento; todas provam o produto funcionando; aria-hidden nas decorativas; prompts.md explica por que não há foto; animação só transform/opacity, uma vez, desligada com reduced-motion."
+      }
+    ],
+    "total": 30
+  },
+  "avisos": [
+    "CTA visível em só 6 de 13 telas de rolagem a 360px: repita o CTA a cada ~1,5 tela ou use barra fixa"
+  ],
+  "medidas": {
+    "360": {
+      "tipografia": {
+        "fonte": "Manrope",
+        "propria": true,
+        "px": 28,
+        "aperto": -0.04,
+        "entrelinha": 1.06
+      },
+      "atmosfera": {
+        "total": 8,
+        "ricos": 8,
+        "chapados": []
+      },
+      "midias": [
+        {
+          "tipo": "3d",
+          "el": "div.palco \"Desenvor Gestão conta comercial HOJE 🔎",
+          "naDobra": true
+        },
+        {
+          "tipo": "svg",
+          "el": "svg",
+          "naDobra": false
+        }
+      ],
+      "profundidade": {
+        "elementos": 37,
+        "ctaRelevo": true
+      },
+      "eixo": {
+        "total": 3,
+        "centrados": 3,
+        "fora": [],
+        "cardsTextoEsquerda": [],
+        "cards": 0
+      },
+      "texto": [
+        {
+          "el": "section.painel.hero \"LISTA DE ESPERA ABERTA O relatório sai s\"",
+          "palavras": 90,
+          "limite": 35,
+          "passou": false
+        },
+        {
+          "el": "section.painel.claro \"SEGUNDA-FEIRA, 9H Hoje, quem avisa que a\"",
+          "palavras": 83,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "#como",
+          "palavras": 109,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "section.painel.claro \"Uma ficha de cliente alimenta tudo. O ca\"",
+          "palavras": 151,
+          "limite": 110,
+          "passou": false
+        },
+        {
+          "el": "section.painel.seguro \"Meta Ads WhatsApp oficial Instagram Goog\"",
+          "palavras": 50,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "section.painel.prova \"Não é protótipo. Roda todo dia dentro da\"",
+          "palavras": 32,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "#lista",
+          "palavras": 78,
+          "limite": 110,
+          "passou": true
+        }
+      ],
+      "jargao": [],
+      "cabecalho": {
+        "altura": 56,
+        "fixo": true,
+        "temCta": true,
+        "menuEscondido": false
+      },
+      "rolagemLateral": false,
+      "larguraDoc": 360,
+      "alturaDoc": 8111,
+      "contraste": {
+        "ok": 140,
+        "total": 141,
+        "abaixoDe3": 0,
+        "falhas": [
+          {
+            "el": "span \"Roda todo dia dentro da Desenvor, com o \"",
+            "razao": 4.05,
+            "minimo": 4.5
+          }
+        ],
+        "sobreImagem": [
+          "p.pilula \"LISTA DE ESPERA ABERTA\"",
+          "#hero-titulo",
+          "span \"O saldo avisa antes de acabar.\"",
+          "p.hero-apoio \"Feito dentro de uma agência de tráfego: \"",
+          "a.btn.btn-principal \"Entrar na lista de espera\"",
+          "p.sobre \"SEGUNDA-FEIRA, 9H\"",
+          "#dor-titulo",
+          "p \"Relatório montado à mão, conta sem saldo\""
+        ]
+      },
+      "fonte": {
+        "corpoOk": 26,
+        "corpoTotal": 26,
+        "falhas": []
+      },
+      "alvos": {
+        "ok": 18,
+        "total": 18,
+        "falhas": []
+      },
+      "cta": {
+        "el": "a.btn.btn-principal \"Entrar na lista de espera\"",
+        "origem": "data-cta=principal",
+        "topo": 385,
+        "base": 433,
+        "altura": 48,
+        "naDobra": true
+      },
+      "todosCta": [
+        22,
+        385,
+        3205,
+        7122
+      ],
+      "ctaFixo": false,
+      "seo": {
+        "lang": "pt-BR",
+        "titulo": "Desenvor Gestão | Sistema para agência de tráfego pago",
+        "descricao": "Relatório pronto toda segunda, aviso de saldo e de campanha parada no WhatsApp. O sistema de gestão feito dentro de uma agência de tráfego.",
+        "h1": [
+          "O relatório sai sozinho. O saldo avisa antes de acabar."
+        ],
+        "ogImage": "https://gestao.desenvor.com.br/assets/og-image.png",
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "zoomBloqueado": false,
+        "canonical": "https://gestao.desenvor.com.br/",
+        "jsonld": 1
+      },
+      "semAlt": [],
+      "grandesDemais": [],
+      "linhasLongas": [],
+      "lcp": 856,
+      "lcpEl": "h1#hero-titulo",
+      "cls": 0,
+      "cadenciaCta": {
+        "telas": 13,
+        "comCta": 6
+      },
+      "bytes": 43300,
+      "js": 1759,
+      "carga": 3255
+    },
+    "390": {
+      "tipografia": {
+        "fonte": "Manrope",
+        "propria": true,
+        "px": 29,
+        "aperto": -0.04,
+        "entrelinha": 1.06
+      },
+      "atmosfera": {
+        "total": 8,
+        "ricos": 8,
+        "chapados": []
+      },
+      "midias": [
+        {
+          "tipo": "3d",
+          "el": "div.palco \"Desenvor Gestão conta comercial HOJE 🔎",
+          "naDobra": true
+        },
+        {
+          "tipo": "svg",
+          "el": "svg",
+          "naDobra": false
+        }
+      ],
+      "profundidade": {
+        "elementos": 35,
+        "ctaRelevo": true
+      },
+      "eixo": {
+        "total": 3,
+        "centrados": 3,
+        "fora": [],
+        "cardsTextoEsquerda": [],
+        "cards": 0
+      },
+      "texto": [
+        {
+          "el": "section.painel.hero \"LISTA DE ESPERA ABERTA O relatório sai s\"",
+          "palavras": 90,
+          "limite": 35,
+          "passou": false
+        },
+        {
+          "el": "section.painel.claro \"SEGUNDA-FEIRA, 9H Hoje, quem avisa que a\"",
+          "palavras": 83,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "#como",
+          "palavras": 109,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "section.painel.claro \"Uma ficha de cliente alimenta tudo. O ca\"",
+          "palavras": 151,
+          "limite": 110,
+          "passou": false
+        },
+        {
+          "el": "section.painel.seguro \"Meta Ads WhatsApp oficial Instagram Goog\"",
+          "palavras": 50,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "section.painel.prova \"Não é protótipo. Roda todo dia dentro da\"",
+          "palavras": 32,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "#lista",
+          "palavras": 78,
+          "limite": 110,
+          "passou": true
+        }
+      ],
+      "jargao": [],
+      "cabecalho": {
+        "altura": 56,
+        "fixo": true,
+        "temCta": true,
+        "menuEscondido": false
+      },
+      "rolagemLateral": false,
+      "larguraDoc": 390,
+      "alturaDoc": 7903,
+      "contraste": {
+        "ok": 138,
+        "total": 139,
+        "abaixoDe3": 0,
+        "falhas": [
+          {
+            "el": "span \"Roda todo dia dentro da Desenvor, com o \"",
+            "razao": 4.05,
+            "minimo": 4.5
+          }
+        ],
+        "sobreImagem": [
+          "p.pilula \"LISTA DE ESPERA ABERTA\"",
+          "#hero-titulo",
+          "span \"O saldo avisa antes de acabar.\"",
+          "p.hero-apoio \"Feito dentro de uma agência de tráfego: \"",
+          "a.btn.btn-principal \"Entrar na lista de espera\"",
+          "p.sobre \"SEGUNDA-FEIRA, 9H\"",
+          "#dor-titulo",
+          "p \"Relatório montado à mão, conta sem saldo\""
+        ]
+      },
+      "fonte": {
+        "corpoOk": 24,
+        "corpoTotal": 24,
+        "falhas": []
+      },
+      "alvos": {
+        "ok": 18,
+        "total": 18,
+        "falhas": []
+      },
+      "cta": {
+        "el": "a.btn.btn-principal \"Entrar na lista de espera\"",
+        "origem": "data-cta=principal",
+        "topo": 389,
+        "base": 437,
+        "altura": 48,
+        "naDobra": true
+      },
+      "todosCta": [
+        22,
+        389,
+        3220,
+        6981
+      ],
+      "ctaFixo": false,
+      "seo": {
+        "lang": "pt-BR",
+        "titulo": "Desenvor Gestão | Sistema para agência de tráfego pago",
+        "descricao": "Relatório pronto toda segunda, aviso de saldo e de campanha parada no WhatsApp. O sistema de gestão feito dentro de uma agência de tráfego.",
+        "h1": [
+          "O relatório sai sozinho. O saldo avisa antes de acabar."
+        ],
+        "ogImage": "https://gestao.desenvor.com.br/assets/og-image.png",
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "zoomBloqueado": false,
+        "canonical": "https://gestao.desenvor.com.br/",
+        "jsonld": 1
+      },
+      "semAlt": [],
+      "grandesDemais": [],
+      "linhasLongas": [],
+      "lcp": 76,
+      "lcpEl": "h1#hero-titulo",
+      "cls": 0,
+      "cadenciaCta": {
+        "telas": 10,
+        "comCta": 8
+      },
+      "bytes": 0,
+      "js": 0,
+      "carga": 1256
+    },
+    "1440": {
+      "tipografia": {
+        "fonte": "Manrope",
+        "propria": true,
+        "px": 61,
+        "aperto": -0.04,
+        "entrelinha": 1.06
+      },
+      "atmosfera": {
+        "total": 8,
+        "ricos": 8,
+        "chapados": []
+      },
+      "midias": [
+        {
+          "tipo": "3d",
+          "el": "div.palco \"Moda Bella Relatório semanal · 17 a 23/",
+          "naDobra": true
+        },
+        {
+          "tipo": "svg",
+          "el": "svg",
+          "naDobra": true
+        },
+        {
+          "tipo": "svg",
+          "el": "svg",
+          "naDobra": false
+        }
+      ],
+      "profundidade": {
+        "elementos": 37,
+        "ctaRelevo": true
+      },
+      "eixo": {
+        "total": 13,
+        "centrados": 13,
+        "fora": [],
+        "cardsTextoEsquerda": [],
+        "cards": 10
+      },
+      "texto": [
+        {
+          "el": "section.painel.hero \"LISTA DE ESPERA ABERTA O relatório sai s\"",
+          "palavras": 168,
+          "limite": 35,
+          "passou": false
+        },
+        {
+          "el": "section.painel.claro \"SEGUNDA-FEIRA, 9H Hoje, quem avisa que a\"",
+          "palavras": 83,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "#como",
+          "palavras": 109,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "section.painel.claro \"Uma ficha de cliente alimenta tudo. O ca\"",
+          "palavras": 151,
+          "limite": 110,
+          "passou": false
+        },
+        {
+          "el": "section.painel.seguro \"Meta Ads WhatsApp oficial Instagram Goog\"",
+          "palavras": 50,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "section.painel.prova \"Não é protótipo. Roda todo dia dentro da\"",
+          "palavras": 32,
+          "limite": 110,
+          "passou": true
+        },
+        {
+          "el": "#lista",
+          "palavras": 78,
+          "limite": 110,
+          "passou": true
+        }
+      ],
+      "jargao": [],
+      "cabecalho": {
+        "altura": 56,
+        "fixo": true,
+        "temCta": true,
+        "menuEscondido": false
+      },
+      "rolagemLateral": false,
+      "larguraDoc": 1440,
+      "alturaDoc": 6896,
+      "contraste": {
+        "ok": 167,
+        "total": 168,
+        "abaixoDe3": 0,
+        "falhas": [
+          {
+            "el": "span \"Roda todo dia dentro da Desenvor, com o \"",
+            "razao": 4.05,
+            "minimo": 4.5
+          }
+        ],
+        "sobreImagem": [
+          "p.pilula \"LISTA DE ESPERA ABERTA\"",
+          "#hero-titulo",
+          "span \"O saldo avisa antes de acabar.\"",
+          "p.hero-apoio \"Feito dentro de uma agência de tráfego: \"",
+          "a.btn.btn-principal \"Entrar na lista de espera\"",
+          "span.selo-hora \"DE HORA EM HORA\"",
+          "span \"Saldo das contas de anúncio\"",
+          "p.sobre \"SEGUNDA-FEIRA, 9H\""
+        ]
+      },
+      "fonte": {
+        "corpoOk": 24,
+        "corpoTotal": 24,
+        "falhas": []
+      },
+      "alvos": {
+        "ok": 18,
+        "total": 18,
+        "falhas": []
+      },
+      "cta": {
+        "el": "a.btn.btn-principal \"Entrar na lista de espera\"",
+        "origem": "data-cta=principal",
+        "topo": 443,
+        "base": 491,
+        "altura": 48,
+        "naDobra": true
+      },
+      "todosCta": [
+        22,
+        443,
+        2883,
+        6324
+      ],
+      "ctaFixo": false,
+      "seo": {
+        "lang": "pt-BR",
+        "titulo": "Desenvor Gestão | Sistema para agência de tráfego pago",
+        "descricao": "Relatório pronto toda segunda, aviso de saldo e de campanha parada no WhatsApp. O sistema de gestão feito dentro de uma agência de tráfego.",
+        "h1": [
+          "O relatório sai sozinho. O saldo avisa antes de acabar."
+        ],
+        "ogImage": "https://gestao.desenvor.com.br/assets/og-image.png",
+        "viewport": "width=device-width, initial-scale=1, viewport-fit=cover",
+        "zoomBloqueado": false,
+        "canonical": "https://gestao.desenvor.com.br/",
+        "jsonld": 1
+      },
+      "semAlt": [],
+      "grandesDemais": [],
+      "linhasLongas": [],
+      "lcp": 84,
+      "lcpEl": "span",
+      "cls": 0,
+      "bytes": 0,
+      "js": 0,
+      "carga": 1248
+    },
+    "reduzido": {
+      "animacoesInfinitas": []
+    }
+  }
+}
