@@ -18,8 +18,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="/gestao/assets/logo.svg" type="image/svg+xml" />
   <link rel="preload" href="/gestao/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/gestao/css/base.css" />
-  <link rel="stylesheet" href="/gestao/css/site.css" />
+  <script>document.documentElement.classList.add("js")</script>
+  <link rel="stylesheet" href="/gestao/css/base.css?v=202611271730" />
+  <link rel="stylesheet" href="/gestao/css/site.css?v=202611271730" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"SoftwareApplication","name":"Desenvor Gestão","applicationCategory":"BusinessApplication","operatingSystem":"Web, Android, iOS","description":"Sistema de gestão para agências de tráfego pago: relatórios automáticos, avisos de saldo e campanha parada no WhatsApp, carteira, criativo e equipe.","url":"https://gestao.desenvor.com.br/","publisher":{"@type":"Organization","name":"Desenvor Digital","url":"https://bio.desenvor.com.br"}},
@@ -69,9 +70,9 @@
             <span class="rel-periodo">Relatório semanal <em>· 17 a 23/11</em></span>
           </div>
           <div class="rel-kpis">
-            <div><small>Resultados</small><strong>412</strong><span>no período</span></div>
-            <div><small>Custo por resultado</small><strong>R$ 4,87</strong><span>média do período</span></div>
-            <div><small>Valor usado</small><strong>R$ 2.006</strong><span>total investido</span></div>
+            <div><small>Resultados</small><strong data-conta="412">412</strong><span>no período</span></div>
+            <div><small>Custo por resultado</small><strong data-conta="4.87" data-casas="2" data-prefixo="R$ ">R$ 4,87</strong><span>média do período</span></div>
+            <div><small>Valor usado</small><strong data-conta="2006" data-prefixo="R$ ">R$ 2.006</strong><span>total investido</span></div>
           </div>
           <div class="rel-camps">
             <small>CAMPANHAS</small>
@@ -126,12 +127,13 @@
           <h2 id="dor-titulo">Hoje, quem avisa que a campanha parou é o cliente.</h2>
           <p>Relatório montado à mão, conta sem saldo descoberta tarde, informação espalhada em planilha, quadro e conversa. A rotina depende da memória de cada um.</p>
         </div>
-        <div class="grupo" aria-label="Exemplo de mensagens de clientes">
+        <div class="grupo" aria-label="Exemplo de mensagens de clientes" data-anima="conversa">
           <div class="grupo-topo"><span class="grupo-foto">MB</span><span>Moda Bella · grupo<small>cliente</small></span></div>
           <div class="bolha" style="--i:0">Oi, meu anúncio parou? Não chegou ninguém hoje 😕<span>09:02</span></div>
           <div class="bolha" style="--i:1">Cadê o relatório da semana?<span>09:15</span></div>
           <div class="bolha" style="--i:2">Quem cuida da minha conta agora?<span>09:31</span></div>
           <div class="bolha" style="--i:3">O vídeo novo já foi aprovado?<span>09:48</span></div>
+          <div class="digitando" aria-hidden="true"><i></i><i></i><i></i></div>
         </div>
       </div>
       <p class="ponte">E se o sistema avisasse antes do cliente?</p>
@@ -144,7 +146,7 @@
           <h2 id="semana-titulo">A semana que roda sozinha.</h2>
           <p>Robôs agendados fazem o trabalho repetitivo, sem ninguém lembrar.</p>
         </div>
-        <ol class="trilha">
+        <ol class="trilha" data-anima="trilha">
           <li><span class="hora">Toda segunda</span><div class="marco"><b>Relatórios no WhatsApp</b>Lê a semana de cada conta e manda o relatório pronto ao gestor.</div></li>
           <li><span class="hora">De hora em hora</span><div class="marco"><b>Saldo e campanha parada</b>Saldo baixo, pagamento recusado ou anúncio reprovado. Sem recarga em 24 h, lembra de novo.</div></li>
           <li><span class="hora">Todo dia, 8h10</span><div class="marco"><b>Revisão das campanhas</b>Confere cada campanha com 11 regras e aponta problema, melhora e oportunidade.</div></li>
@@ -166,10 +168,10 @@
         </div>
         <div class="bento">
 
-          <article class="bloco bloco-grande">
-            <div class="tela tela-ranking" aria-hidden="true">
-              <div class="tela-barra"><span class="aba ativa">Mensagens</span><span class="aba">Site</span><span class="aba">Perfil</span><span class="atualizado">Atualizado agora</span></div>
-              <ol class="ranking">
+          <article data-inclina class="bloco bloco-grande">
+            <div class="tela tela-ranking" data-ranking>
+              <div class="tela-barra" role="group" aria-label="Tipo de campanha (exemplo)"><button type="button" class="aba ativa" aria-pressed="true" data-tipo="mensagens">Mensagens</button><button type="button" class="aba" aria-pressed="false" data-tipo="site">Site</button><button type="button" class="aba" aria-pressed="false" data-tipo="perfil">Perfil</button><span class="atualizado">Atualizado agora</span></div>
+              <ol class="ranking" aria-live="polite">
                 <li class="caro"><em>1</em><span>Studio Rosa<small>Mensagens | Promo · 41 conv</small></span><i></i><b>R$ 2,84 <u>▲ 0,31</u></b></li>
                 <li class="medio"><em>2</em><span>Casa Linho<small>Mensagens | Inverno · 96 conv</small></span><i></i><b>R$ 1,42 <u class="bom">▼ 0,08</u></b></li>
                 <li class="bom"><em>3</em><span>Moda Bella<small>Coleção verão · 268 conv <mark>novo</mark></small></span><i></i><b>R$ 0,87 <u class="bom">▼ 0,12</u></b></li>
@@ -179,27 +181,28 @@
             <p>Ranking do custo mais caro ao mais barato, revisor diário e UTI de clientes.</p>
           </article>
 
-          <article class="bloco">
-            <div class="tela tela-kanban" aria-hidden="true">
+          <article data-inclina class="bloco">
+            <div class="tela tela-kanban" aria-hidden="true" data-anima="kanban">
               <div class="col"><small>Dados enviados</small><span></span><span></span></div>
-              <div class="col"><small>Configurar BM</small><span class="laranja"></span></div>
+              <div class="col"><small>Configurar BM</small><span class="laranja"><em>Conta ligada ✓</em></span></div>
               <div class="col"><small>Agendar gravação</small><span></span></div>
             </div>
             <h3>Carteira e onboarding</h3>
             <p>Cliente novo em 8 etapas que se marcam sozinhas.</p>
           </article>
 
-          <article class="bloco">
-            <div class="tela tela-esteira" aria-hidden="true">
+          <article data-inclina class="bloco">
+            <div class="tela tela-esteira" aria-hidden="true" data-anima="esteira">
               <span style="--c:#ff8a57">Gravação</span><span style="--c:#2fb488">Decupado</span><span style="--c:#e9a52b">Em edição</span><span style="--c:#8b80e8">Ajustes</span><span style="--c:#6fae2f">Prontos</span><span style="--c:#4f93db">Postado</span>
             </div>
             <h3>Setor criativo</h3>
             <p>Vídeo em 9 etapas, com aprovação antes do cliente.</p>
           </article>
 
-          <article class="bloco bloco-largo">
-            <div class="tela tela-bot" aria-hidden="true">
+          <article data-inclina class="bloco bloco-largo">
+            <div class="tela tela-bot" aria-hidden="true" data-anima="bot">
               <div class="b-eu">saldo</div>
+              <div class="digitando"><i></i><i></i><i></i></div>
               <div class="b-sis"><b>Saldo das contas</b> (12)<br />🔴 Esgotadas (1): Ateliê Lume<br />🟡 Até R$ 100 (1): Studio Rosa R$ 84,50<br />🟢 Em dia: 9 · 💳 Cartão: 1</div>
             </div>
             <h3>Equipe e comunicação</h3>
@@ -212,17 +215,20 @@
     <!-- 5 · OBJEÇÃO: oficial e seguro (estrutura: órbita) -->
     <section class="painel seguro" aria-labelledby="seguro-titulo">
       <div class="miolo seguro-grade">
-        <div class="orbita" aria-hidden="true">
-          <svg viewBox="0 0 400 400">
+        <div class="orbita-bloco">
+        <div class="orbita" data-orbita>
+          <svg viewBox="0 0 400 400" aria-hidden="true">
             <circle cx="200" cy="200" r="150" />
             <circle cx="200" cy="200" r="95" />
           </svg>
-          <span class="nucleo"><img src="/gestao/assets/logo.svg" width="250" height="193" alt="" /></span>
-          <span class="sat" style="--a:-90deg">Meta Ads</span>
-          <span class="sat" style="--a:-18deg">WhatsApp oficial</span>
-          <span class="sat" style="--a:54deg">Instagram</span>
-          <span class="sat" style="--a:126deg">Google Agenda</span>
-          <span class="sat" style="--a:198deg">IA</span>
+          <span class="nucleo" aria-hidden="true"><img src="/gestao/assets/logo.svg" width="250" height="193" alt="" /></span>
+          <button type="button" class="sat" style="--a:-90deg" data-desc="Lê contas de anúncio, campanhas, resultados e saldo pela API oficial de marketing.">Meta Ads</button>
+          <button type="button" class="sat" style="--a:-18deg" data-desc="Envio por modelos aprovados e caixa de entrada pela API oficial, sem risco de bloqueio.">WhatsApp oficial</button>
+          <button type="button" class="sat" style="--a:54deg" data-desc="Comentários e mensagens das contas conectadas, com respostas automáticas.">Instagram</button>
+          <button type="button" class="sat" style="--a:126deg" data-desc="As gravações agendadas aparecem e se atualizam no calendário da equipe.">Google Agenda</button>
+          <button type="button" class="sat" style="--a:198deg" data-desc="Modelos de IA para conversas, legendas, roteiros e stories.">IA</button>
+        </div>
+        <p class="orbita-legenda" aria-live="polite" data-legenda>Toque numa integração para ver o que ela faz.</p>
         </div>
         <div class="seguro-texto">
           <h2 id="seguro-titulo">Só integração oficial. Sem risco de bloqueio do número.</h2>
@@ -240,9 +246,9 @@
       <div class="miolo">
         <h2 id="prova-titulo" class="declaracao">Não é protótipo. <span>Roda todo dia dentro da Desenvor, com o tráfego, o criativo e os sócios.</span></h2>
         <div class="numeros">
-          <div><strong>27</strong><span>telas, cada uma com uma função</span></div>
-          <div><strong>5</strong><span>integrações oficiais</span></div>
-          <div><strong>24 h</strong><span>de robôs trabalhando</span></div>
+          <div><strong data-conta="27">27</strong><span>telas, cada uma com uma função</span></div>
+          <div><strong data-conta="5">5</strong><span>integrações oficiais</span></div>
+          <div><strong data-conta="24" data-sufixo=" h">24 h</strong><span>de robôs trabalhando</span></div>
         </div>
       </div>
     </section>
@@ -296,6 +302,6 @@
   <a class="barra-acao btn btn-principal" href="#lista" data-barra hidden>Entrar na lista de espera</a>
 
 
-  <script src="/gestao/js/main.js" defer></script>
+  <script src="/gestao/js/main.js?v=202611271730" defer></script>
 </body>
 </html>

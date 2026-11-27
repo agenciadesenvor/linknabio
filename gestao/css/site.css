@@ -421,3 +421,81 @@ section h2 { font-weight: 800; letter-spacing: -.035em; line-height: 1.08; text-
 }
 .barra-acao.fora { transform: translateY(140%); opacity: 0; }
 @media (min-width: 768px) { .barra-acao { display: none !important; } }
+
+/* ==========================================================
+   Interações e animações (só com JS; sem JS tudo aparece parado)
+   Regra: só transform/opacity, uma vez, ao entrar na tela.
+   ========================================================== */
+:root { --entra: 520ms cubic-bezier(.2, .8, .2, 1); }
+
+/* "digitando…" do WhatsApp */
+.digitando { display: none; align-self: flex-start; gap: 4px; padding: 12px 14px; border-radius: 4px 14px 14px 14px; background: #fff; box-shadow: 0 1px 1px rgb(0 0 0 / .08); }
+.tela-bot .digitando { background: #1f2c34; }
+.digitando.on { display: inline-flex; }
+.digitando i { width: 7px; height: 7px; border-radius: 50%; background: #8696a0; animation: pula 1s ease-in-out infinite; }
+.digitando i:nth-child(2) { animation-delay: .15s; }
+.digitando i:nth-child(3) { animation-delay: .3s; }
+@keyframes pula { 0%, 60%, 100% { transform: translateY(0); opacity: .5; } 30% { transform: translateY(-4px); opacity: 1; } }
+
+/* 2 · as mensagens do cliente chegam uma a uma */
+.js [data-anima="conversa"] .bolha { opacity: 0; transform: translateY(10px) scale(.97); transition: opacity var(--entra), transform var(--entra); }
+.js [data-anima="conversa"] .bolha.chegou { opacity: 1; transform: none; }
+
+/* 3 · o trilho se preenche e cada horário acende */
+.js .trilha::before { background: linear-gradient(180deg, transparent, rgb(253 78 23 / .22) 8%, rgb(253 78 23 / .22) 92%, transparent); }
+.js .trilha::after {
+  content: ""; position: absolute; top: 8px; bottom: 8px; left: 50%; width: 2px; margin-left: -1px;
+  background: linear-gradient(180deg, #ff7a21, #fd4e17);
+  transform-origin: top; transform: scaleY(var(--p, 0));
+  transition: transform 700ms cubic-bezier(.2, .8, .2, 1);
+}
+.js .trilha li { opacity: .3; transform: translateY(14px); transition: opacity var(--entra), transform var(--entra); }
+.js .trilha li.visto { opacity: 1; transform: none; }
+.hora { transition: color 300ms ease, background-color 300ms ease, box-shadow 300ms ease; }
+.js .trilha li.visto .hora { color: #00101f; background-color: #ff7a21; box-shadow: inset 0 0 0 1px #ff7a21, 0 0 0 6px var(--marinho), 0 0 24px rgb(253 78 23 / .5); }
+
+/* 4 · ranking com abas */
+button.aba { font: inherit; font-weight: 700; font-size: 13px; border: 0; cursor: pointer; min-height: 44px; padding: 8px 14px; transition: background-color 200ms ease, color 200ms ease; }
+@media (hover: hover) and (pointer: fine) { button.aba:not(.ativa):hover { color: var(--tinta); background-color: #17416f; } }
+.ranking li { transition: opacity 260ms ease, transform 260ms ease; }
+.ranking.trocando li { opacity: 0; transform: translateY(6px); }
+.ranking i { transform-origin: left; transition: transform 700ms cubic-bezier(.2, .8, .2, 1); }
+.js .tela-ranking:not(.visto) .ranking i { transform: scaleX(0); }
+.ranking.trocando i { transform: scaleX(0); transition: none; }
+
+/* 4 · onboarding: o card anda para a próxima etapa e se marca sozinho */
+.col span.laranja { display: grid; place-items: center; transition: background-color 400ms ease, box-shadow 400ms ease; }
+.col span.laranja em { font-style: normal; font-size: 13px; font-weight: 800; color: var(--pago); opacity: 0; transition: opacity 300ms ease; }
+.col span.laranja.feito { background: rgb(94 233 160 / .14); box-shadow: inset 3px 0 0 var(--pago); height: auto; min-height: 30px; padding: 4px; }
+.col span.laranja.feito em { opacity: 1; }
+
+/* 4 · esteira: o vídeo percorre as etapas */
+.tela-esteira span { transition: transform 260ms cubic-bezier(.2, .8, .2, 1), background-color 260ms ease, box-shadow 260ms ease; }
+.tela-esteira span.aqui { transform: scale(1.1); background: color-mix(in srgb, var(--c) 34%, transparent); box-shadow: inset 0 0 0 1px var(--c), 0 6px 18px -6px var(--c); }
+
+/* 4 · robô: alguém pergunta "saldo" e a resposta chega */
+.js [data-anima="bot"] .b-eu, .js [data-anima="bot"] .b-sis { opacity: 0; transform: translateY(8px); transition: opacity var(--entra), transform var(--entra); }
+.js [data-anima="bot"] .b-eu.chegou, .js [data-anima="bot"] .b-sis.chegou { opacity: 1; transform: none; }
+
+/* 4 · cards do bento inclinam seguindo o mouse (só com mouse) */
+@media (hover: hover) and (pointer: fine) {
+  [data-inclina] { transform: perspective(900px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)); transition: transform 300ms cubic-bezier(.2, .8, .2, 1), box-shadow 300ms ease; will-change: transform; }
+  [data-inclina]:hover { box-shadow: 0 1px 2px rgb(1 30 64 / .06), 0 16px 32px -10px rgb(1 30 64 / .2), 0 40px 70px -30px rgb(1 30 64 / .28); }
+}
+
+/* 5 · órbita: anéis girando devagar (só quando visíveis) e integrações clicáveis */
+.orbita svg { animation: gira 60s linear infinite; animation-play-state: paused; }
+.orbita.ativa svg { animation-play-state: running; }
+@keyframes gira { to { transform: rotate(360deg); } }
+button.sat { min-width: 44px; font: inherit; font-weight: 800; font-size: 13px; color: var(--tinta); border: 0; cursor: pointer; min-height: 44px; transition: box-shadow 200ms ease, color 200ms ease; }
+button.sat[aria-pressed="true"] { color: #00101f; background-image: linear-gradient(180deg, #ff9450, #fd4e17); box-shadow: inset 0 1px 0 rgb(255 255 255 / .4), 0 8px 20px -8px rgb(253 78 23 / .7); }
+@media (hover: hover) and (pointer: fine) { button.sat:not([aria-pressed="true"]):hover { box-shadow: var(--brilho-topo), inset 0 0 0 1px rgb(255 122 33 / .6), var(--sombra-1); } }
+.orbita-bloco { display: flex; flex-direction: column; align-items: center; gap: var(--e3); }
+.orbita-legenda { max-width: 36ch; min-height: 3em; text-align: center; color: var(--tinta-2); text-wrap: balance; }
+
+@media (prefers-reduced-motion: reduce) {
+  .js .trilha li, .js [data-anima] .bolha, .js [data-anima="bot"] > * { opacity: 1 !important; transform: none !important; }
+  .js .trilha::after { transform: scaleY(1); }
+  .orbita svg { animation: none; }
+  [data-inclina] { transform: none !important; }
+}
