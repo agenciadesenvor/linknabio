@@ -7,7 +7,7 @@ colors:
   tinta: "#011e40"
   tinta-2: "#3d4a63"
   tinta-3: "#5b6275"
-  tinta-quente: "#8f735e"
+  tinta-quente: "#ef4a14"
   linha: "rgba(70,45,20,.10)"
   linha-forte: "rgba(70,45,20,.22)"
   acao: "#011e40"
@@ -33,7 +33,7 @@ verificação obrigatória.
 
 | Site | O que peguei | O que evitei |
 |---|---|---|
-| hostcel.com.br (desktop e celular) | papel quente; título enorme centralizado em dois tempos (1ª parte apagada, 2ª cheia); fonte geométrica no título + mono nos rótulos; chips em mono com "↳" no topo; ícone da marca "flutuando" dentro do título; dois botões + pílula de prova; produto subindo sobre mosaico de quadradinhos; cards brancos que mostram um pedaço de tela; dúvidas em cards empilhados | degradê dentro do título (virou cor sólida apagada); "+ de 500 provedores" (não temos número igual: a pílula diz o que é verdade); texto, logos e layout idênticos |
+| hostcel.com.br (desktop e celular) | papel quente; título enorme centralizado em dois tempos (1ª parte em laranja, 2ª cheia); fonte geométrica no título + mono nos rótulos; chips em mono com "↳" no topo; ícone da marca "flutuando" dentro do título; dois botões + pílula de prova; produto subindo sobre mosaico de quadradinhos; cards brancos que mostram um pedaço de tela; dúvidas em cards empilhados | degradê dentro do título (virou cor sólida apagada); "+ de 500 provedores" (não temos número igual: a pílula diz o que é verdade); texto, logos e layout idênticos |
 
 **O que virou regra:** título de seção em dois tempos com o ponto final laranja;
 rótulos em JetBrains Mono; folhas brancas com sombra quente, sem borda; o
@@ -68,7 +68,7 @@ sistema; `data-tema="claro"` força o claro. Rodapé usa `.noite`.
 | `--superficie` | `#ffffff` | `#011e40` | a folha |
 | `--rebaixo` | `#f1ebe3` | `#01162e` | campo, tela de maquete |
 | `--tinta` / `-2` / `-3` | `#011e40` / `#3d4a63` / `#5b6275` | `#f5f6fa` / `#b9c7d9` / `#93a6bf` | texto |
-| `--tinta-quente` | `#8f735e` | `#c9ab93` | 1ª parte dos títulos (só texto grande) |
+| `--tinta-quente` | `#ef4a14` | `#ff7a21` | 1ª parte dos títulos, em laranja (só texto grande) |
 | `--acao` | `#011e40` (texto branco) | `#fd4e17` (texto marinho) | botão cheio, aba ativa |
 | `--marca` / `--marca-texto` | `#fd4e17` / `#c2410c` | `#ff7a21` / `#ff9a5c` | ponto, mosaico, rótulo laranja |
 | `--ok` / `--alerta` / `--erro` | `#0f7a5a` / `#9a5d00` / `#c4243f` | `#5ee9a0` / `#ffd166` / `#ff6470` | só estado |

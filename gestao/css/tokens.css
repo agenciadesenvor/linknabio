@@ -21,7 +21,7 @@
   --tinta: #011e40;
   --tinta-2: #3d4a63;
   --tinta-3: #5b6275;        /* 5,1:1 no rebaixo */
-  --tinta-quente: #8f735e;   /* 1ª linha dos títulos: apagada e quente (3,5:1 no papel, texto grande) */
+  --tinta-quente: #ef4a14;   /* 1ª parte dos títulos em laranja: 3,2:1 no papel (texto grande pede 3:1) */
 
   /* linhas */
   --linha: rgba(70, 45, 20, 0.10);
@@ -92,7 +92,7 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-tema="claro"]) {
     --fundo: #00101f; --superficie: #011e40; --rebaixo: #01162e;
-    --tinta: #f5f6fa; --tinta-2: #b9c7d9; --tinta-3: #93a6bf; --tinta-quente: #c9ab93;
+    --tinta: #f5f6fa; --tinta-2: #b9c7d9; --tinta-3: #93a6bf; --tinta-quente: #ff7a21;
     --linha: rgba(255, 255, 255, 0.09); --linha-forte: rgba(255, 255, 255, 0.2);
     --acao: #fd4e17; --acao-forte: #ff7a21; --acao-texto: #00101f;
     --marca: #ff7a21; --marca-texto: #ff9a5c; --marca-suave: #3a1a0b;
