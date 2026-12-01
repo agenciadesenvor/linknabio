@@ -1,170 +1,118 @@
 /* ==========================================================
    Desenvor Sistem · tokens (cara-propria)
-   Mundo: "o relatório de segunda". Papel gelo frio com pauta de planilha,
-   folhas brancas com filete laranja (as caixas do relatório real), tinta marinho.
-   Ação = marinho (o botão principal do sistema no tema claro).
-   Laranja = marca: filete, ponto final do título, sobrelinha. Nunca botão no claro.
-   Cores tiradas de desenvorsistem/src/index.css.
+   Mundo: "papel quente de fim de tarde" (referência estudada: hostcel.com.br;
+   peguei escala, ritmo e voz; não peguei texto, marca nem degradê no título).
+   Papel morno, folhas brancas com sombra macia, luz quente nos cantos do topo,
+   mosaico de quadradinhos laranja como assinatura (uma vez, atrás do produto).
+   Tinta e ação marinho (Desenvor). Laranja = marca: ponto final, mosaico, detalhe.
    ========================================================== */
 
-@font-face {
-  font-family: 'Manrope';
-  font-style: normal;
-  font-weight: 400 800;
-  font-display: swap;
-  src: url('/gestao/fonts/manrope-latin.woff2') format('woff2');
-}
+@font-face { font-family: 'Outfit'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('/gestao/fonts/outfit-latin.woff2') format('woff2'); }
+@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 400 800; font-display: swap; src: url('/gestao/fonts/manrope-latin.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 600; font-display: swap; src: url('/gestao/fonts/jetbrainsmono-latin.woff2') format('woff2'); }
 
 :root {
-  /* superfícies */
-  --fundo: #eef1f6;        /* papel gelo, puxado 3% para o marinho */
-  --superficie: #ffffff;   /* a folha */
-  --rebaixo: #e4e9f1;      /* campo, trilho, área afundada */
+  /* superfícies: papel morno, puxado 4% para o laranja */
+  --fundo: #f3efe9;
+  --superficie: #ffffff;
+  --rebaixo: #f1ebe3;
 
-  /* tinta */
-  --tinta: #011e40;        /* ink do sistema (claro) */
-  --tinta-2: #3f5573;
-  --tinta-3: #4c5e79;      /* 6,5:1 na folha, 5,4:1 no rebaixo */
+  /* tinta: marinho da Desenvor */
+  --tinta: #011e40;
+  --tinta-2: #3d4a63;
+  --tinta-3: #5b6275;        /* 5,1:1 no rebaixo */
+  --tinta-quente: #8f735e;   /* 1ª linha dos títulos: apagada e quente (3,5:1 no papel, texto grande) */
 
   /* linhas */
-  --linha: rgba(1, 30, 64, 0.10);
-  --linha-forte: rgba(1, 30, 64, 0.22);
-  --pauta: rgba(1, 30, 64, 0.045);   /* pauta da planilha no fundo */
+  --linha: rgba(70, 45, 20, 0.10);
+  --linha-forte: rgba(70, 45, 20, 0.22);
 
   /* ação: uma só */
   --acao: #011e40;
   --acao-forte: #00101f;
-  --acao-suave: color-mix(in srgb, var(--acao) 8%, transparent);
   --acao-texto: #ffffff;
 
-  /* marca: filete, ponto final, sobrelinha (não é botão) */
+  /* marca */
   --marca: #fd4e17;
-  --marca-texto: #c2410c;  /* laranja para texto pequeno: 5,2:1 na folha */
-  --marca-suave: #ffede6;
+  --marca-2: #ff8a3d;
+  --marca-texto: #c2410c;   /* laranja para texto pequeno: 5,0:1 no papel */
+  --marca-suave: #ffeadf;
 
-  /* estados (os do SaldoBadge do sistema) */
+  /* estados (SaldoBadge do sistema) */
   --ok: #0f7a5a;      --ok-suave: #e3f3ec;
   --alerta: #9a5d00;  --alerta-suave: #fbeed3;
   --erro: #c4243f;    --erro-suave: #fde7eb;
-  --info: #2a62c4;    --info-suave: #e8effb;
+  --info: #2a62c4;
   --foco: #2a62c4;
 
-  /* profundidade: borda nas folhas; sombra só no que flutua */
-  --sombra-flutua: 0 2px 4px rgba(1, 30, 64, 0.06), 0 18px 40px -16px rgba(1, 30, 64, 0.28);
-  --sombra-alta: 0 4px 10px rgba(1, 30, 64, 0.08), 0 32px 64px -24px rgba(1, 30, 64, 0.38);
+  /* luz: sombra macia e quente nas folhas (sem borda); mais alta no que flutua */
+  --sombra: 0 1px 2px rgba(70, 45, 20, 0.05), 0 10px 30px -14px rgba(70, 45, 20, 0.18);
+  --sombra-flutua: 0 2px 6px rgba(70, 45, 20, 0.07), 0 24px 50px -20px rgba(70, 45, 20, 0.32);
+  --sombra-alta: 0 4px 10px rgba(1, 16, 31, 0.10), 0 36px 70px -26px rgba(1, 16, 31, 0.45);
+  --luz-topo: radial-gradient(42% 60% at 0% 0%, rgba(255, 170, 110, 0.20), transparent 70%), radial-gradient(42% 60% at 100% 0%, rgba(255, 190, 140, 0.16), transparent 70%);
 
-  /* maquete do WhatsApp (tema escuro do app, fiel ao real) */
-  --aparelho: #0d1b2a;        /* o corpo do celular: escuro nos dois temas */
-  --zap-fundo: #0b141a;
-  --zap-barra: #1f2c34;
-  --zap-balao: #1f2c34;
-  --zap-meu: #005c4b;
-  --zap-tinta: #e9edef;
-  --zap-tinta-3: #8696a0;
-  --zap-claro-fundo: #e9ebe4;
-  --zap-claro-balao: #ffffff;
-  --zap-claro-tinta: #111b21;
-  --zap-claro-tinta-3: #54656f;
-  --zap-destaque: #ffb08a;     /* valor em destaque no balão escuro: 7,9:1 */
-  --zap-claro-meu: #d9fdd3;    /* balão enviado do WhatsApp claro */
-
-  /* tons das etapas de vídeo (desenvorsistem/src/index.css) */
+  /* maquetes */
+  --aparelho: #0d1b2a;
+  --zap-fundo: #0b141a; --zap-barra: #1f2c34; --zap-balao: #1f2c34;
+  --zap-tinta: #e9edef; --zap-tinta-3: #8696a0; --zap-destaque: #ffb08a;
+  --zap-claro-fundo: #ece8df; --zap-claro-balao: #ffffff; --zap-claro-meu: #d9fdd3;
+  --zap-claro-tinta: #111b21; --zap-claro-tinta-3: #54656f;
   --tom-1: #d9622a; --tom-2: #1f8f6a; --tom-3: #a8730f; --tom-4: #6b5fd1; --tom-5: #4f7f1f; --tom-6: #2f72bd;
 
-  /* tipografia: Manrope (a fonte do sistema), escala 1,25 a partir de 16 */
+  /* tipografia: Outfit (título) + Manrope (texto, a fonte do sistema) + JetBrains Mono (rótulos) */
+  --font-display: 'Outfit', ui-sans-serif, system-ui, sans-serif;
   --font: 'Manrope', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --t-rotulo: 13px;
-  --t-corpo: 16px;
-  --t-1: 20px; --t-2: 25px; --t-3: 31px; --t-4: 39px; --t-5: 49px; --t-6: 61px; --t-7: 76px;
-  --lh-corpo: 1.5;
-  --lh-titulo: 1.08;
-  --medida: 62ch;
+  --font-mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  --t-rotulo: 13px; --t-corpo: 16px;
+  --t-1: 20px; --t-2: 25px; --t-3: 31px; --t-4: 39px; --t-5: 49px; --t-6: 61px; --t-7: 76px; --t-8: 95px;
+  --lh-corpo: 1.55;
+  --medida: 60ch;
 
   /* espaço: base 8 */
   --e-meio: 4px; --e-1: 8px; --e-2: 16px; --e-3: 24px; --e-4: 32px; --e-5: 40px;
   --e-6: 48px; --e-8: 64px; --e-10: 80px; --e-12: 96px; --e-16: 128px;
-  --secao: clamp(64px, 8vw, 128px);
+  --secao: clamp(80px, 10vw, 144px);
 
-  /* grade */
-  --goteira: clamp(16px, 2vw, 24px);
   --margem: clamp(16px, 5vw, 40px);
   --conteudo: 74rem;
 
-  /* raios: um por família */
-  --r-controle: 12px;  /* campo, aba */
-  --r-folha: 16px;     /* folha / card */
-  --r-pilula: 999px;   /* botão (pílula, como no sistema), chip */
-  --r-celular: 40px;   /* o aparelho */
+  /* raios */
+  --r-controle: 12px; --r-folha: 22px; --r-pilula: 999px; --r-celular: 40px;
 
-  /* toque */
-  --alvo: 44px;
-  --alvo-cta: 48px;
+  --alvo: 44px; --alvo-cta: 52px;
+  --z-topo: 20; --z-barra: 30;
 
-  /* camadas */
-  --z-topo: 20;
-  --z-barra: 30;
-
-  /* movimento */
   --curva: cubic-bezier(0.2, 0.8, 0.2, 1);
-  --d-rapida: 120ms;
-  --d-media: 200ms;
-  --d-entra: 520ms;
+  --d-rapida: 120ms; --d-media: 200ms; --d-entra: 520ms;
 
   color-scheme: light;
 }
 
-/* escuro: os tokens do tema escuro do sistema */
+/* escuro: os tokens do tema escuro do sistema, com a mesma luz quente */
 @media (prefers-color-scheme: dark) {
   :root:not([data-tema="claro"]) {
-    --fundo: #00101f;
-    --superficie: #011e40;
-    --rebaixo: #01162e;
-    --tinta: #f5f6fa;
-    --tinta-2: #b9c7d9;
-    --tinta-3: #93a6bf;
-    --linha: rgba(255, 255, 255, 0.09);
-    --linha-forte: rgba(255, 255, 255, 0.2);
-    --pauta: rgba(255, 255, 255, 0.03);
-    --acao: #fd4e17;         /* no escuro o botão é laranja, como no sistema */
-    --acao-forte: #ff7a21;
-    --acao-texto: #00101f;
-    --marca: #ff7a21;
-    --marca-texto: #ff9a5c;
-    --marca-suave: #3a1a0b;
-    --ok: #5ee9a0;     --ok-suave: #06281c;
-    --alerta: #ffd166; --alerta-suave: #33280a;
-    --erro: #ff6470;   --erro-suave: #3a1219;
-    --info: #6cb4ff;   --info-suave: #0b2a4d;
-    --foco: #6cb4ff;
-    --sombra-flutua: 0 2px 4px rgba(0, 0, 0, 0.3), 0 18px 40px -16px rgba(0, 0, 0, 0.7);
-    --sombra-alta: 0 4px 10px rgba(0, 0, 0, 0.35), 0 32px 64px -24px rgba(0, 0, 0, 0.8);
+    --fundo: #00101f; --superficie: #011e40; --rebaixo: #01162e;
+    --tinta: #f5f6fa; --tinta-2: #b9c7d9; --tinta-3: #93a6bf; --tinta-quente: #c9ab93;
+    --linha: rgba(255, 255, 255, 0.09); --linha-forte: rgba(255, 255, 255, 0.2);
+    --acao: #fd4e17; --acao-forte: #ff7a21; --acao-texto: #00101f;
+    --marca: #ff7a21; --marca-texto: #ff9a5c; --marca-suave: #3a1a0b;
+    --ok: #5ee9a0; --ok-suave: #06281c; --alerta: #ffd166; --alerta-suave: #33280a; --erro: #ff6470; --erro-suave: #3a1219;
+    --info: #6cb4ff; --foco: #6cb4ff;
+    --sombra: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 12px 30px -16px rgba(0, 0, 0, 0.6);
+    --sombra-flutua: 0 2px 6px rgba(0, 0, 0, 0.3), 0 24px 50px -20px rgba(0, 0, 0, 0.75);
+    --sombra-alta: 0 4px 10px rgba(0, 0, 0, 0.35), 0 36px 70px -26px rgba(0, 0, 0, 0.85);
+    --luz-topo: radial-gradient(42% 60% at 0% 0%, rgba(253, 78, 23, 0.14), transparent 70%), radial-gradient(42% 60% at 100% 0%, rgba(255, 122, 33, 0.10), transparent 70%);
     color-scheme: dark;
   }
 }
 
-/* a faixa da noite (semana e rodapé): os robôs trabalham enquanto a agência dorme.
-   Redefine os mesmos papéis no escuro, em qualquer tema. */
+/* faixa da noite (só o rodapé): os mesmos papéis no escuro */
 .noite {
-  --fundo: #00101f;
-  --superficie: #011e40;
-  --rebaixo: #01162e;
-  --tinta: #f5f6fa;
-  --tinta-2: #b9c7d9;
-  --tinta-3: #93a6bf;
-  --linha: rgba(255, 255, 255, 0.09);
-  --linha-forte: rgba(255, 255, 255, 0.2);
-  --pauta: rgba(255, 255, 255, 0.03);
-  --acao: #fd4e17;
-  --acao-forte: #ff7a21;
-  --acao-texto: #00101f;
-  --marca: #ff7a21;
-  --marca-texto: #ff9a5c;
-  --ok: #5ee9a0; --ok-suave: #06281c;
-  --foco: #6cb4ff;
+  --fundo: #00101f; --superficie: #011e40; --rebaixo: #01162e;
+  --tinta: #f5f6fa; --tinta-2: #b9c7d9; --tinta-3: #93a6bf;
+  --linha: rgba(255, 255, 255, 0.09); --linha-forte: rgba(255, 255, 255, 0.2);
+  --marca-texto: #ff9a5c; --ok: #5ee9a0; --foco: #6cb4ff;
   color-scheme: dark;
-}
-@media (prefers-color-scheme: dark) {
-  :root:not([data-tema="claro"]) .noite { --fundo: #000a14; }  /* um degrau abaixo da página */
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -176,26 +124,19 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { background-color: var(--fundo); -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
 body {
-  font-family: var(--font);
-  font-size: var(--t-corpo);
-  line-height: var(--lh-corpo);
-  color: var(--tinta);
-  background-color: var(--fundo);
-  /* a pauta da planilha: uma linha a cada 32px */
-  background-image: repeating-linear-gradient(180deg, transparent 0 31px, var(--pauta) 31px 32px);
-  -webkit-font-smoothing: antialiased;
-  text-rendering: optimizeLegibility;
-  overflow-x: hidden;
+  font-family: var(--font); font-size: var(--t-corpo); line-height: var(--lh-corpo);
+  color: var(--tinta); background-color: var(--fundo);
+  -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-x: hidden;
 }
-h1, h2, h3 { font-weight: 800; line-height: var(--lh-titulo); letter-spacing: -0.03em; text-wrap: balance; }
-h1 { letter-spacing: -0.04em; }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.02; letter-spacing: -0.045em; text-wrap: balance; }
+h3 { letter-spacing: -0.02em; line-height: 1.2; }
 p { text-wrap: pretty; }
 img, svg { display: block; max-width: 100%; }
 a { color: inherit; }
 .num { font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
-.rotulo { font-size: var(--t-rotulo); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tinta-3); }
-.ponto { color: var(--marca); }   /* o ponto final do título na cor da marca */
+.mono, .rotulo { font-family: var(--font-mono); font-size: var(--t-rotulo); font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; color: var(--tinta-3); }
+.ponto { color: var(--marca); }
+.quente { color: var(--tinta-quente); }   /* a 1ª linha dos títulos */
 :focus-visible { outline: 2px solid var(--foco); outline-offset: 2px; border-radius: 6px; }
 ::selection { background: var(--marca-suave); color: var(--tinta); }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-[class*="grade"] > * { min-width: 0; }

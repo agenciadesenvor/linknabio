@@ -214,3 +214,34 @@
     });
   }
 })();
+
+// Mosaico de quadradinhos atrás do produto (assinatura visual, uma vez por página).
+// Opacidade sorteada uma vez, mais densa embaixo; aparece aos poucos e fica parado.
+(function () {
+  var m = document.querySelector('[data-mosaico]');
+  if (!m) return;
+  var semMovimento = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function montar() {
+    var r = m.getBoundingClientRect(), passo = 26;
+    var cols = Math.floor(r.width / passo), lins = Math.ceil(r.height / passo);
+    var frag = document.createDocumentFragment(), itens = [];
+    for (var y = 0; y < lins; y++) for (var x = 0; x < cols; x++) {
+      var i = document.createElement('i');
+      var peso = y / lins;                         // mais cheio perto do chão
+      var o = Math.random() < 0.18 + peso * 0.5 ? (0.08 + Math.random() * (0.25 + peso * 0.45)) : 0;
+      i.dataset.o = o.toFixed(2);
+      frag.appendChild(i); itens.push(i);
+    }
+    m.textContent = ''; m.appendChild(frag);
+    requestAnimationFrame(function () {
+      itens.forEach(function (i, n) {
+        var aplicar = function () { i.style.setProperty('--o', i.dataset.o); };
+        semMovimento ? aplicar() : setTimeout(aplicar, 200 + (n % 37) * 22);
+      });
+    });
+  }
+  montar();
+  // só remonta se a largura mudar (a barra do navegador do celular muda só a altura)
+  var largura = innerWidth, t;
+  addEventListener('resize', function () { if (innerWidth === largura) return; largura = innerWidth; clearTimeout(t); t = setTimeout(montar, 200); });
+})();
