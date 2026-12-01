@@ -1,9 +1,9 @@
 ---
 name: Desenvor Sistem (site de produto)
 colors:
-  fundo: "#f3efe9"
+  fundo: "#ffeee3"
   superficie: "#ffffff"
-  rebaixo: "#f1ebe3"
+  rebaixo: "#fff1e8"
   tinta: "#011e40"
   tinta-2: "#3d4a63"
   tinta-3: "#5b6275"
@@ -42,7 +42,7 @@ a dor (conversa ao lado do texto).
 
 ## 1. Atmosfera
 
-**Mundo: "papel quente de fim de tarde".** Papel morno (`#f3efe9`), luz quente
+**Mundo: "papel quente de fim de tarde".** Papel laranja-claro (`#ffeee3`, pedido do dono em 2026-12-01: "troque o fundo bege"), luz quente
 nos cantos do topo, folhas brancas com sombra macia e quente, tinta marinho da
 Desenvor. Assinatura: mosaico de quadradinhos laranja atrás do celular do hero.
 
@@ -64,9 +64,9 @@ sistema; `data-tema="claro"` força o claro. Rodapé usa `.noite`.
 
 | Token | Claro | Escuro | Papel |
 |---|---|---|---|
-| `--fundo` | `#f3efe9` | `#00101f` | o papel |
+| `--fundo` | `#ffeee3` | `#00101f` | o papel |
 | `--superficie` | `#ffffff` | `#011e40` | a folha |
-| `--rebaixo` | `#f1ebe3` | `#01162e` | campo, tela de maquete |
+| `--rebaixo` | `#fff1e8` | `#01162e` | campo, tela de maquete |
 | `--tinta` / `-2` / `-3` | `#011e40` / `#3d4a63` / `#5b6275` | `#f5f6fa` / `#b9c7d9` / `#93a6bf` | texto |
 | `--tinta-quente` | `#ef4a14` | `#ff7a21` | 1ª parte dos títulos, em laranja (só texto grande) |
 | `--acao` | `#011e40` (texto branco) | `#fd4e17` (texto marinho) | botão cheio, aba ativa |

@@ -12,10 +12,10 @@
 @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 600; font-display: swap; src: url('/gestao/fonts/jetbrainsmono-latin.woff2') format('woff2'); }
 
 :root {
-  /* superfícies: papel morno, puxado 4% para o laranja */
-  --fundo: #f3efe9;
+  /* superfícies: papel laranja-claro (pêssego) */
+  --fundo: #ffeee3;
   --superficie: #ffffff;
-  --rebaixo: #f1ebe3;
+  --rebaixo: #fff1e8;
 
   /* tinta: marinho da Desenvor */
   --tinta: #011e40;
@@ -49,7 +49,7 @@
   --sombra: 0 1px 2px rgba(70, 45, 20, 0.05), 0 10px 30px -14px rgba(70, 45, 20, 0.18);
   --sombra-flutua: 0 2px 6px rgba(70, 45, 20, 0.07), 0 24px 50px -20px rgba(70, 45, 20, 0.32);
   --sombra-alta: 0 4px 10px rgba(1, 16, 31, 0.10), 0 36px 70px -26px rgba(1, 16, 31, 0.45);
-  --luz-topo: radial-gradient(42% 60% at 0% 0%, rgba(255, 170, 110, 0.20), transparent 70%), radial-gradient(42% 60% at 100% 0%, rgba(255, 190, 140, 0.16), transparent 70%);
+  --luz-topo: radial-gradient(42% 60% at 0% 0%, rgba(255, 150, 90, 0.26), transparent 70%), radial-gradient(42% 60% at 100% 0%, rgba(255, 170, 110, 0.22), transparent 70%);
 
   /* maquetes */
   --aparelho: #0d1b2a;
