@@ -57,8 +57,9 @@ Desenvor. Assinatura: mosaico de quadradinhos laranja atrás do celular do hero.
 cliente, avatar ou depoimento inventado (só 27 telas, 5 integrações, 24 h).
 Sem contorno colorido em card para marcar estado (regra do sistema real).
 
-**Temas:** claro é o padrão; escuro segue `prefers-color-scheme` com os tokens do
-sistema; `data-tema="claro"` força o claro. Rodapé usa `.noite`.
+**Temas:** o site é **sempre claro** (`data-tema="claro"` no `<html>`, pedido do dono
+em 2026-12-01). Os tokens do escuro continuam em `tokens.css`: tirar o atributo
+volta a seguir o tema do aparelho. Rodapé usa `.noite`.
 
 ## 2. Cores e papéis
 
