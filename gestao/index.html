@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Desenvor Sistem | Sistema para dono de agência de tráfego</title>
   <meta name="description" content="Relatório pronto toda segunda e alerta de saldo e de campanha parada no seu WhatsApp. O sistema de gestão para dono de agência de tráfego." />
-  <meta name="theme-color" content="#00101f" />
-  <meta name="color-scheme" content="dark" />
+  <meta name="theme-color" content="#eef1f6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#00101f" media="(prefers-color-scheme: dark)" />
+  <meta name="color-scheme" content="light dark" />
   <link rel="canonical" href="https://gestao.desenvor.com.br/" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="pt_BR" />
@@ -19,8 +20,8 @@
   <link rel="icon" href="/gestao/assets/logo.svg" type="image/svg+xml" />
   <link rel="preload" href="/gestao/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin />
   <script>document.documentElement.classList.add("js")</script>
-  <link rel="stylesheet" href="/gestao/css/base.css?v=202611271735" />
-  <link rel="stylesheet" href="/gestao/css/site.css?v=202611271735" />
+  <link rel="stylesheet" href="/gestao/css/tokens.css?v=1" />
+  <link rel="stylesheet" href="/gestao/css/site.css?v=1" />
   <script type="application/ld+json">
   {"@context":"https://schema.org","@graph":[
     {"@type":"SoftwareApplication","name":"Desenvor Sistem","applicationCategory":"BusinessApplication","operatingSystem":"Web, Android, iOS","description":"Sistema de gestão para agências de tráfego pago: relatórios automáticos, avisos de saldo e campanha parada no WhatsApp, carteira, criativo e equipe.","url":"https://gestao.desenvor.com.br/","publisher":{"@type":"Organization","name":"Desenvor Digital","url":"https://bio.desenvor.com.br"}},
@@ -40,135 +41,124 @@
       <img src="/gestao/assets/logo.svg" width="250" height="193" alt="" />
       <span>Desenvor <b>Sistem</b></span>
     </a>
-    <a class="btn btn-secundario btn-topo" href="#lista" data-cta>Entrar na lista</a>
+    <a class="btn btn-linha btn-topo" href="#lista" data-cta>Entrar na lista</a>
   </header>
 
   <main>
-    <!-- 1 · HERO: o celular recebendo os avisos -->
-    <section class="painel hero" aria-labelledby="hero-titulo">
-      <div class="hero-texto miolo">
-        <p class="pilula"><span class="ponto" aria-hidden="true"></span>Lista de espera aberta</p>
-        <h1 id="hero-titulo">O relatório sai sozinho. <span>O saldo avisa antes de acabar.</span></h1>
-        <p class="hero-apoio">Relatório de segunda pronto, alerta de saldo no seu WhatsApp e a carteira inteira da agência num painel só.</p>
-        <div class="hero-acoes">
-          <a class="btn btn-principal" href="#lista" data-cta="principal">Entrar na lista de espera <svg class="seta" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
-      </div>
-
-      <!-- Palco: celular no centro, relatório à esquerda, saldo à direita (pódio). Dados fictícios. -->
-      <div class="palco" aria-hidden="true">
-        <svg class="fios" viewBox="0 0 1200 520" preserveAspectRatio="none">
-          <path d="M600 0 C 600 120, 300 120, 250 230" />
-          <path d="M600 0 C 600 120, 900 120, 950 230" />
-        </svg>
-
-        <!-- peça esquerda: a imagem do relatório semanal (branca, como sai no sistema) -->
-        <div class="peca peca-esq relatorio">
-          <div class="rel-cab">
-            <img src="/gestao/assets/logo.svg" width="250" height="193" alt="" />
-            <span class="rel-empresa">Moda Bella</span>
-            <span class="rel-periodo">Relatório semanal <em>· 17 a 23/11</em></span>
-          </div>
-          <div class="rel-kpis">
-            <div><small>Resultados</small><strong data-conta="412">412</strong><span>no período</span></div>
-            <div><small>Custo por resultado</small><strong data-conta="4.87" data-casas="2" data-prefixo="R$ ">R$ 4,87</strong><span>média do período</span></div>
-            <div><small>Valor usado</small><strong data-conta="2006" data-prefixo="R$ ">R$ 2.006</strong><span>total investido</span></div>
-          </div>
-          <div class="rel-camps">
-            <small>CAMPANHAS</small>
-            <div><b>Mensagens · Coleção verão</b><i>R$ 1.240</i><span>268 conversas · R$ 4,63 cada</span></div>
-            <div><b>Visitas ao perfil</b><i>R$ 766</i><span>144 visitas · R$ 5,32 cada</span></div>
-          </div>
+    <!-- 1 · HERO · pilha deslocada: a folha do relatório atrás, o celular na frente -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="miolo hero-grade">
+        <div class="hero-texto">
+          <p class="sobrelinha">Lista de espera aberta</p>
+          <h1 id="hero-titulo">O relatório sai sozinho<span class="ponto">.</span> <span class="apagado">O saldo avisa antes de acabar<span class="ponto">.</span></span></h1>
+          <p class="apoio">Relatório de segunda pronto, alerta de saldo no seu WhatsApp e a carteira inteira da agência num painel só.</p>
+          <a class="btn btn-acao" href="#lista" data-cta="principal">Entrar na lista de espera <svg class="seta" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
 
-        <!-- peça central: o celular com a conversa -->
-        <div class="celular">
-          <div class="celular-tela">
-            <div class="zap-topo">
-              <span class="zap-avatar"><img src="/gestao/assets/logo.svg" width="250" height="193" alt="" /></span>
-              <span class="zap-nome">Desenvor Sistem<small>conta comercial</small></span>
+        <div class="cena" aria-hidden="true">
+          <!-- a folha: a imagem do relatório semanal, como o sistema gera (dados fictícios) -->
+          <div class="folha relatorio">
+            <div class="rel-cab">
+              <img src="/gestao/assets/logo.svg" width="250" height="193" alt="" />
+              <div><span class="rel-empresa">Moda Bella</span><span class="rel-periodo">Relatório semanal <em>· 17 a 23/11</em></span></div>
             </div>
-            <div class="zap-conversa">
-              <span class="zap-data">HOJE</span>
-              <div class="msg" style="--i:0">
-                🔎 <b>Revisão de hoje:</b> 2 contas com algo errado (Loja Aurora, Ateliê Lume) e 5 pontos de melhora.
-                <span class="msg-hora">08:10 ✓✓</span>
+            <div class="rel-kpis">
+              <div><small>Resultados</small><strong class="num" data-conta="412">412</strong><span>no período</span></div>
+              <div><small>Custo por resultado</small><strong class="num" data-conta="4.87" data-casas="2" data-prefixo="R$ ">R$ 4,87</strong><span>média do período</span></div>
+              <div><small>Valor usado</small><strong class="num" data-conta="2006" data-prefixo="R$ ">R$ 2.006</strong><span>total investido</span></div>
+            </div>
+            <div class="rel-camps">
+              <small>Campanhas</small>
+              <div><b>Mensagens · Coleção verão</b><i class="num">R$ 1.240</i><span>268 conversas · R$ 4,63 cada</span></div>
+              <div><b>Visitas ao perfil</b><i class="num">R$ 766</i><span>144 visitas · R$ 5,32 cada</span></div>
+            </div>
+          </div>
+
+          <!-- o celular: o sistema falando no WhatsApp -->
+          <div class="celular">
+            <div class="celular-tela">
+              <div class="zap-topo">
+                <span class="zap-avatar"><img src="/gestao/assets/logo.svg" width="250" height="193" alt="" /></span>
+                <span class="zap-nome">Desenvor Sistem<small>conta comercial</small></span>
               </div>
-              <div class="msg" style="--i:1">
-                🔴 <b>Anúncios parados</b> · Ateliê Lume: saldo acabou. Confira no Gerenciador de Anúncios.
-                <span class="msg-hora">10:00 ✓✓</span>
-              </div>
-              <div class="msg" style="--i:2">
-                💰 <b>Conta recarregada</b> · Ateliê Lume: saldo foi de <strong>R$ 0,00</strong> para <strong>R$ 500,00</strong>.
-                <span class="msg-hora">10:42 ✓✓</span>
+              <div class="zap-conversa">
+                <span class="zap-data">HOJE</span>
+                <div class="msg" style="--i:0">🔎 <b>Revisão de hoje:</b> 2 contas com algo errado (Loja Aurora, Ateliê Lume) e 5 pontos de melhora.<span class="msg-hora">08:10 ✓✓</span></div>
+                <div class="msg" style="--i:1">🔴 <b>Anúncios parados</b> · Ateliê Lume: saldo acabou. Confira no Gerenciador de Anúncios.<span class="msg-hora">10:00 ✓✓</span></div>
+                <div class="msg" style="--i:2">💰 <b>Conta recarregada</b> · Ateliê Lume: saldo foi de <strong>R$ 0,00</strong> para <strong>R$ 500,00</strong>.<span class="msg-hora">10:42 ✓✓</span></div>
               </div>
             </div>
           </div>
-        </div>
-
-        <!-- peça direita: saldo das contas de anúncio (semáforo) -->
-        <div class="peca peca-dir">
-          <div class="peca-cab"><span class="selo-hora">DE HORA EM HORA</span><span>Saldo das contas de anúncio</span></div>
-          <ul class="semaforo">
-            <li>Moda Bella<b class="ok"><i></i>R$ 1.240,00</b></li>
-            <li>Studio Rosa<b class="baixo">⚠ R$ 84,50</b></li>
-            <li>Ateliê Lume<b class="esgotado">Esgotado</b></li>
-            <li>Casa Linho<b class="cartao">Cartão</b></li>
-          </ul>
         </div>
       </div>
     </section>
 
-    <!-- 2 · DOR: hoje quem avisa é o cliente (estrutura: conversa) -->
-    <section class="painel claro dor" aria-labelledby="dor-titulo">
+    <!-- 2 · FRISO (prova): morde a borda de baixo do hero -->
+    <section class="friso-sec" aria-labelledby="prova-titulo">
+      <div class="miolo">
+        <div class="folha friso">
+          <h2 id="prova-titulo" class="friso-frase">Não é protótipo<span class="ponto">.</span> <span class="apagado">Roda todo dia dentro da Desenvor, com o tráfego, o criativo e os sócios.</span></h2>
+          <div class="friso-numeros">
+            <div><strong class="num" data-conta="27">27</strong><span class="rotulo">telas, cada uma com uma função</span></div>
+            <div><strong class="num" data-conta="5">5</strong><span class="rotulo">integrações oficiais</span></div>
+            <div><strong class="num" data-conta="24" data-sufixo=" h">24 h</strong><span class="rotulo">de robôs trabalhando</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 · DOR · conversa: o grupo do cliente cobrando -->
+    <section class="dor" aria-labelledby="dor-titulo">
       <div class="miolo dor-grade">
-        <div class="dor-texto">
-          <p class="sobre">Segunda-feira, 9h</p>
-          <h2 id="dor-titulo">Você descobre que a campanha parou quando o cliente cobra no grupo.</h2>
-          <p>Segunda é dia de montar relatório conta por conta. O saldo acaba no fim de semana, o anúncio é reprovado e ninguém vê. E a rotina da agência mora na cabeça de cada gestor.</p>
+        <div class="moldura">
+          <p class="sobrelinha">Segunda-feira, 9h</p>
+          <h2 id="dor-titulo">Você descobre que a campanha parou quando o cliente cobra no grupo<span class="ponto">.</span></h2>
+          <p class="apoio">Segunda é dia de montar relatório conta por conta. O saldo acaba no fim de semana, o anúncio é reprovado e ninguém vê. E a rotina da agência mora na cabeça de cada gestor.</p>
         </div>
         <div class="grupo" aria-label="Exemplo de mensagens de clientes" data-anima="conversa">
           <div class="grupo-topo"><span class="grupo-foto">MB</span><span>Moda Bella · grupo<small>cliente</small></span></div>
-          <div class="bolha" style="--i:0">Oi, meu anúncio parou? Não chegou ninguém hoje 😕<span>09:02</span></div>
-          <div class="bolha" style="--i:1">Cadê o relatório da semana?<span>09:15</span></div>
-          <div class="bolha" style="--i:2">Quem cuida da minha conta agora?<span>09:31</span></div>
-          <div class="bolha" style="--i:3">O vídeo novo já foi aprovado?<span>09:48</span></div>
+          <div class="bolha">Oi, meu anúncio parou? Não chegou ninguém hoje 😕<span>09:02</span></div>
+          <div class="bolha">Cadê o relatório da semana?<span>09:15</span></div>
+          <div class="bolha">Quem cuida da minha conta agora?<span>09:31</span></div>
+          <div class="bolha">O vídeo novo já foi aprovado?<span>09:48</span></div>
           <div class="digitando" aria-hidden="true"><i></i><i></i><i></i></div>
         </div>
       </div>
-      <p class="ponte">E se o alerta chegasse para você antes de chegar no grupo?</p>
+      <p class="ponte miolo">E se o alerta chegasse para você antes de chegar no grupo?</p>
     </section>
 
-    <!-- 3 · VIRADA: a semana que roda sozinha (estrutura: linha do tempo vertical) -->
-    <section class="painel semana" id="como" aria-labelledby="semana-titulo">
+    <!-- 4 · A SEMANA · agenda: horário à esquerda, o que o robô faz à direita, na faixa da noite -->
+    <section class="semana noite" id="como" aria-labelledby="semana-titulo">
       <div class="miolo">
-        <div class="cab-secao">
-          <h2 id="semana-titulo">Enquanto você sobe campanha, o sistema faz o resto.</h2>
-          <p>Robôs agendados cuidam do repetitivo.</p>
+        <div class="moldura">
+          <p class="sobrelinha">A semana</p>
+          <h2 id="semana-titulo">Enquanto você sobe campanha, o sistema faz o resto<span class="ponto">.</span></h2>
+          <p class="apoio">Robôs agendados cuidam do repetitivo.</p>
         </div>
-        <ol class="trilha" data-anima="trilha">
-          <li><span class="hora">Toda segunda</span><div class="marco"><b>Relatório pronto no WhatsApp</b>Lê a semana de cada conta e entrega pronto ao gestor.</div></li>
-          <li><span class="hora">De hora em hora</span><div class="marco"><b>Saldo e campanha parada</b>Saldo baixo, pagamento recusado ou anúncio reprovado. Sem recarga em 24 h, cobra de novo.</div></li>
-          <li><span class="hora">Todo dia, 8h10</span><div class="marco"><b>Revisão das campanhas</b>11 regras apontam onde mexer antes de você abrir o Gerenciador.</div></li>
-          <li><span class="hora">A cada 5 min</span><div class="marco"><b>Lembretes da equipe</b>Lembretes e mensagens programadas saem na hora marcada.</div></li>
-          <li><span class="hora">24 horas</span><div class="marco"><b>Lead do Instagram</b>Comentou a palavra-chave, recebe a conversa no direct e vira lead.</div></li>
+        <ol class="agenda" data-anima="trilha">
+          <li><span class="hora num">Toda segunda</span><div class="marco"><b>Relatório pronto no WhatsApp</b>Lê a semana de cada conta e entrega pronto ao gestor.</div></li>
+          <li><span class="hora num">De hora em hora</span><div class="marco"><b>Saldo e campanha parada</b>Saldo baixo, pagamento recusado ou anúncio reprovado. Sem recarga em 24 h, cobra de novo.</div></li>
+          <li><span class="hora num">Todo dia, 8h10</span><div class="marco"><b>Revisão das campanhas</b>11 regras apontam onde mexer antes de você abrir o Gerenciador.</div></li>
+          <li><span class="hora num">A cada 5 min</span><div class="marco"><b>Lembretes da equipe</b>Lembretes e mensagens programadas saem na hora marcada.</div></li>
+          <li><span class="hora num">24 horas</span><div class="marco"><b>Lead do Instagram</b>Comentou a palavra-chave, recebe a conversa no direct e vira lead.</div></li>
         </ol>
-        <div class="acao-centro">
-          <a class="btn btn-principal" href="#lista" data-cta>Quero isso na minha agência <svg class="seta" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        </div>
+        <a class="btn btn-acao" href="#lista" data-cta>Quero isso na minha agência <svg class="seta" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </section>
 
-    <!-- 4 · OS PILARES: bento com hierarquia (tráfego é o maior) -->
-    <section class="painel claro pilares" aria-labelledby="pilares-titulo">
+    <!-- 5 · OS SETORES · bento de folhas: tráfego é o maior (8/4) -->
+    <section class="pilares" aria-labelledby="pilares-titulo">
       <div class="miolo">
-        <div class="cab-secao">
-          <h2 id="pilares-titulo">Cadastra o cliente uma vez. O resto se alimenta sozinho.</h2>
-          <p>A ficha vira onboarding, relatório, alerta, ranking e quadro do squad. Sem copiar dado de planilha.</p>
+        <div class="moldura moldura-dividida">
+          <div>
+            <p class="sobrelinha">Os quatro setores</p>
+            <h2 id="pilares-titulo">Cadastra o cliente uma vez. O resto se alimenta sozinho<span class="ponto">.</span></h2>
+          </div>
+          <p class="apoio">A ficha vira onboarding, relatório, alerta, ranking e quadro do squad. Sem copiar dado de planilha.</p>
         </div>
         <div class="bento">
 
-          <article data-inclina class="bloco bloco-grande">
+          <article class="folha bloco bloco-grande" data-inclina>
             <div class="tela tela-ranking" data-ranking>
               <div class="tela-barra" role="group" aria-label="Tipo de campanha (exemplo)"><button type="button" class="aba ativa" aria-pressed="true" data-tipo="mensagens">Mensagens</button><button type="button" class="aba" aria-pressed="false" data-tipo="site">Site</button><button type="button" class="aba" aria-pressed="false" data-tipo="perfil">Perfil</button><span class="atualizado">Atualizado agora</span></div>
               <ol class="ranking" aria-live="polite">
@@ -177,108 +167,99 @@
                 <li class="bom"><em>3</em><span>Moda Bella<small>Coleção verão · 268 conv <mark>novo</mark></small></span><i></i><b>R$ 0,87 <u class="bom">▼ 0,12</u></b></li>
               </ol>
             </div>
-            <h3>Tráfego pago</h3>
-            <p>A campanha mais cara da carteira no topo, o gestor de cada conta e quem está na UTI.</p>
+            <div class="bloco-txt">
+              <h3>Tráfego pago</h3>
+              <p>A campanha mais cara da carteira no topo, o gestor de cada conta e quem está na UTI.</p>
+            </div>
           </article>
 
-          <article data-inclina class="bloco">
+          <article class="folha bloco" data-inclina>
             <div class="tela tela-kanban" aria-hidden="true" data-anima="kanban">
               <div class="col"><small>Dados enviados</small><span></span><span></span></div>
-              <div class="col"><small>Configurar BM</small><span class="laranja"><em>Conta ligada ✓</em></span></div>
+              <div class="col"><small>Configurar BM</small><span class="movel"><em>Conta ligada ✓</em></span></div>
               <div class="col"><small>Agendar gravação</small><span></span></div>
             </div>
-            <h3>Carteira e onboarding</h3>
-            <p>Do grupo à primeira campanha em 8 etapas que se marcam sozinhas.</p>
-          </article>
-
-          <article data-inclina class="bloco">
-            <div class="tela tela-esteira" aria-hidden="true" data-anima="esteira">
-              <span style="--c:#ff8a57">Gravação</span><span style="--c:#2fb488">Decupado</span><span style="--c:#e9a52b">Em edição</span><span style="--c:#8b80e8">Ajustes</span><span style="--c:#6fae2f">Prontos</span><span style="--c:#4f93db">Postado</span>
+            <div class="bloco-txt">
+              <h3>Carteira e onboarding</h3>
+              <p>Do grupo à primeira campanha em 8 etapas que se marcam sozinhas.</p>
             </div>
-            <h3>Setor criativo</h3>
-            <p>Da gravação à campanha em 9 etapas, com aprovação antes do cliente.</p>
           </article>
 
-          <article data-inclina class="bloco bloco-largo">
+          <article class="folha bloco" data-inclina>
+            <div class="tela tela-esteira" aria-hidden="true" data-anima="esteira">
+              <span class="t1">Gravação</span><span class="t2">Decupado</span><span class="t3">Em edição</span><span class="t4">Ajustes</span><span class="t5">Prontos</span><span class="t6">Postado</span>
+            </div>
+            <div class="bloco-txt">
+              <h3>Setor criativo</h3>
+              <p>Da gravação à campanha em 9 etapas, com aprovação antes do cliente.</p>
+            </div>
+          </article>
+
+          <article class="folha bloco bloco-largo" data-inclina>
             <div class="tela tela-bot" aria-hidden="true" data-anima="bot">
               <div class="b-eu">saldo</div>
               <div class="digitando"><i></i><i></i><i></i></div>
               <div class="b-sis"><b>Saldo das contas</b> (12)<br />🔴 Esgotadas (1): Ateliê Lume<br />🟡 Até R$ 100 (1): Studio Rosa R$ 84,50<br />🟢 Em dia: 9 · 💳 Cartão: 1</div>
             </div>
-            <h3>Equipe e comunicação</h3>
-            <p>Mande "saldo" no WhatsApp e veja a carteira inteira sem abrir o computador.</p>
+            <div class="bloco-txt">
+              <h3>Equipe e comunicação</h3>
+              <p>Mande "saldo" no WhatsApp e veja a carteira inteira sem abrir o computador.</p>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- 5 · OBJEÇÃO: oficial e seguro (estrutura: órbita) -->
-    <section class="painel seguro" aria-labelledby="seguro-titulo">
+    <!-- 6 · SEGURANÇA · painel de controle: as conexões e o estado de cada uma -->
+    <section class="seguro" aria-labelledby="seguro-titulo">
       <div class="miolo seguro-grade">
-        <div class="orbita-bloco">
-        <div class="orbita" data-orbita>
-          <svg viewBox="0 0 400 400" aria-hidden="true">
-            <circle cx="200" cy="200" r="150" />
-            <circle cx="200" cy="200" r="95" />
-          </svg>
-          <span class="nucleo" aria-hidden="true"><img src="/gestao/assets/logo.svg" width="250" height="193" alt="" /></span>
-          <button type="button" class="sat" style="--a:-90deg" data-desc="Lê contas de anúncio, campanhas, resultados e saldo pela API oficial de marketing.">Meta Ads</button>
-          <button type="button" class="sat" style="--a:-18deg" data-desc="Envio por modelos aprovados e caixa de entrada pela API oficial, sem risco de bloqueio.">WhatsApp oficial</button>
-          <button type="button" class="sat" style="--a:54deg" data-desc="Comentários e mensagens das contas conectadas, com respostas automáticas.">Instagram</button>
-          <button type="button" class="sat" style="--a:126deg" data-desc="As gravações agendadas aparecem e se atualizam no calendário da equipe.">Google Agenda</button>
-          <button type="button" class="sat" style="--a:198deg" data-desc="Modelos de IA para conversas, legendas, roteiros e stories.">IA</button>
-        </div>
-        <p class="orbita-legenda" aria-live="polite" data-legenda>Toque numa integração para ver o que ela faz.</p>
-        </div>
-        <div class="seguro-texto">
-          <h2 id="seguro-titulo">Só API oficial. Nada de gambiarra que coloque conta em risco.</h2>
+        <div class="moldura">
+          <p class="sobrelinha">Conexões</p>
+          <h2 id="seguro-titulo">Só API oficial. Nada de gambiarra que coloque conta em risco<span class="ponto">.</span></h2>
           <ul class="garantias">
             <li><b>API oficial da Meta</b> para Ads, WhatsApp e Instagram. Sem extensão nem automação pirata.</li>
             <li><b>Gestor vê a operação.</b> Financeiro e senhas dos clientes, só os sócios.</li>
             <li><b>Desligou alguém?</b> O acesso cai na hora, mesmo com o sistema aberto.</li>
           </ul>
         </div>
-      </div>
-    </section>
-
-    <!-- 6 · PROVA: nasceu dentro de uma agência (declaração + número gigante) -->
-    <section class="painel prova" aria-labelledby="prova-titulo">
-      <div class="miolo">
-        <h2 id="prova-titulo" class="declaracao">Não é protótipo. <span>Roda todo dia dentro da Desenvor, com o tráfego, o criativo e os sócios.</span></h2>
-        <div class="numeros">
-          <div><strong data-conta="27">27</strong><span>telas, cada uma com uma função</span></div>
-          <div><strong data-conta="5">5</strong><span>integrações oficiais</span></div>
-          <div><strong data-conta="24" data-sufixo=" h">24 h</strong><span>de robôs trabalhando</span></div>
+        <div class="folha painel">
+          <div class="painel-cab"><span class="rotulo">Estado das conexões</span><span class="selo selo-ok"><i></i>5 de 5 oficiais</span></div>
+          <details><summary><span class="con-nome">Meta Ads</span><span class="selo selo-ok"><i></i>API oficial</span></summary><p>Lê contas de anúncio, campanhas, resultados e saldo pela API oficial de marketing.</p></details>
+          <details><summary><span class="con-nome">WhatsApp Business</span><span class="selo selo-ok"><i></i>API oficial</span></summary><p>Envio por modelos aprovados e caixa de entrada pela API oficial, sem risco de bloqueio.</p></details>
+          <details><summary><span class="con-nome">Instagram</span><span class="selo selo-ok"><i></i>API oficial</span></summary><p>Comentários e mensagens das contas conectadas, com respostas automáticas.</p></details>
+          <details><summary><span class="con-nome">Google Agenda</span><span class="selo selo-ok"><i></i>Conta de serviço</span></summary><p>As gravações agendadas aparecem e se atualizam no calendário da equipe.</p></details>
+          <details><summary><span class="con-nome">Inteligência artificial</span><span class="selo selo-ok"><i></i>Ativa</span></summary><p>Modelos de IA para conversas, legendas, roteiros e stories.</p></details>
         </div>
       </div>
     </section>
 
-    <!-- 7 · CHAMADA FINAL: lista de espera + perguntas -->
-    <section class="painel lista" id="lista" aria-labelledby="lista-titulo">
+    <!-- 7 · LISTA DE ESPERA · formulário numa folha, perguntas ao lado -->
+    <section class="lista" id="lista" aria-labelledby="lista-titulo">
       <div class="miolo lista-grade">
-        <div class="lista-texto">
-          <h2 id="lista-titulo">Garanta o lugar da sua agência na fila.</h2>
-          <p>Três campos. A gente chama você no WhatsApp quando abrir a vez da sua agência.</p>
-          <form class="form" data-form novalidate>
-            <label for="f-nome">Seu nome</label>
-            <input id="f-nome" name="nome" type="text" autocomplete="name" required />
-            <label for="f-zap">WhatsApp com DDD</label>
-            <input id="f-zap" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(81) 99999-9999" required />
-            <label for="f-clientes">Quantos clientes sua agência atende? <small>(opcional)</small></label>
-            <select id="f-clientes" name="clientes">
-              <option value="">Prefiro não dizer</option>
-              <option>Até 10</option>
-              <option>11 a 30</option>
-              <option>31 a 60</option>
-              <option>Mais de 60</option>
-            </select>
-            <p class="form-erro" role="alert" hidden></p>
-            <button class="btn btn-principal" type="submit" data-cta>Entrar na lista de espera</button>
-            <p class="form-nota">Sem compromisso e sem spam.</p>
-          </form>
+        <div class="moldura lista-cab">
+          <p class="sobrelinha">Lista de espera</p>
+          <h2 id="lista-titulo">Garanta o lugar da sua agência na fila<span class="ponto">.</span></h2>
+          <p class="apoio">Três campos. A gente chama você no WhatsApp quando abrir a vez da sua agência.</p>
         </div>
+        <form class="folha form" data-form novalidate>
+          <label for="f-nome">Seu nome</label>
+          <input id="f-nome" name="nome" type="text" autocomplete="name" required />
+          <label for="f-zap">WhatsApp com DDD</label>
+          <input id="f-zap" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" placeholder="(81) 99999-9999" required />
+          <label for="f-clientes">Quantos clientes sua agência atende? <small>(opcional)</small></label>
+          <select id="f-clientes" name="clientes">
+            <option value="">Prefiro não dizer</option>
+            <option>Até 10</option>
+            <option>11 a 30</option>
+            <option>31 a 60</option>
+            <option>Mais de 60</option>
+          </select>
+          <p class="form-erro" role="alert" hidden></p>
+          <button class="btn btn-acao" type="submit" data-cta>Entrar na lista de espera</button>
+          <p class="form-nota">Sem compromisso e sem spam.</p>
+        </form>
         <div class="faq" aria-label="Perguntas frequentes">
-          <h3 class="faq-titulo">Perguntas frequentes</h3>
+          <h3 class="rotulo">Perguntas frequentes</h3>
           <details><summary>Quanto vai custar?</summary><p>O valor sai junto com o convite. Entrar na lista não te compromete com nada.</p></details>
           <details><summary>Funciona no celular?</summary><p>Funciona no navegador e pode ser instalado como app no celular e no tablet.</p></details>
           <details><summary>Meus gestores vão ver o financeiro?</summary><p>Não. Cada pessoa vê só as telas do setor dela. Financeiro e senhas dos clientes ficam com os sócios.</p></details>
@@ -288,8 +269,8 @@
     </section>
   </main>
 
-  <!-- RODAPÉ: o "estado do sistema" -->
-  <footer class="painel rodape">
+  <!-- RODAPÉ · o estado do sistema, de volta na faixa da noite -->
+  <footer class="rodape noite">
     <div class="miolo rodape-grade">
       <p class="status"><i aria-hidden="true"></i>Robôs funcionando · próximo relatório <b data-proximo>seg · 08:00</b></p>
       <a class="marca" href="https://bio.desenvor.com.br" aria-label="Desenvor Digital"><img src="/gestao/assets/logo.svg" width="250" height="193" alt="" /><span>Desenvor <b>Sistem</b></span></a>
@@ -299,9 +280,8 @@
   </footer>
 
   <!-- barra de ação no celular (some no formulário) -->
-  <a class="barra-acao btn btn-principal" href="#lista" data-barra hidden>Entrar na lista de espera</a>
+  <a class="barra-acao btn btn-acao" href="#lista" data-barra hidden>Entrar na lista de espera</a>
 
-
-  <script src="/gestao/js/main.js?v=202611271735" defer></script>
+  <script src="/gestao/js/main.js?v=1" defer></script>
 </body>
 </html>

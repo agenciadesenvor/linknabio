@@ -165,7 +165,7 @@
 
   // 4 · Onboarding: o card sai de "Configurar BM", vai para "Agendar gravação" e se marca
   quandoVisivel(document.querySelector('[data-anima="kanban"]'), async function (k) {
-    var card = k.querySelector('.laranja'), destino = k.querySelectorAll('.col')[2];
+    var card = k.querySelector('.movel'), destino = k.querySelectorAll('.col')[2];
     await espera(700);
     var antes = card.getBoundingClientRect();
     destino.insertBefore(card, destino.children[1]);
@@ -197,19 +197,6 @@
     await espera(500); dig.classList.add('on');
     await espera(900); dig.classList.remove('on'); sis.classList.add('chegou');
   });
-
-  // 4 · Cards do bento inclinam seguindo o mouse
-  if (!semMovimento && matchMedia('(hover: hover) and (pointer: fine)').matches) {
-    document.querySelectorAll('[data-inclina]').forEach(function (c) {
-      c.addEventListener('pointermove', function (e) {
-        var r = c.getBoundingClientRect();
-        var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-        c.style.setProperty('--ry', (x * 5).toFixed(2) + 'deg');
-        c.style.setProperty('--rx', (-y * 5).toFixed(2) + 'deg');
-      });
-      c.addEventListener('pointerleave', function () { c.style.setProperty('--rx', '0deg'); c.style.setProperty('--ry', '0deg'); });
-    });
-  }
 
   // 5 · Órbita: gira só quando está na tela; cada integração mostra o que faz
   var orb = document.querySelector('[data-orbita]'), legenda = document.querySelector('[data-legenda]');
